@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #121212;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  color: #ffffff;
+}
+
+/* App Container */
+.app-container {
+  text-align: center;
+  width: 100%;
+  max-width: 450px;
+  padding: 20px;
+}
+
+/* Title */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Input Container */
+.input-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+/* Input */
+input {
+  padding: 12px 18px;
+  width: 200px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: #1e1e1e;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+input:focus {
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.15);
+  background: #2a2a2a;
+}
+
+/* Button */
+button {
+  padding: 12px 25px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: #121212;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 255, 255, 0.3);
+}
+
+/* Weather Card */
+.weather-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 25px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+}
+
+.weather-card h2 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.weather-card p {
+  font-size: 1rem;
+  margin: 5px 0;
+  color: #ddd;
+}
+
+/* Weather Icon */
+.weather-icon {
+  margin-bottom: 15px;
+}
+
+/* Error Message */
+.error {
+  color: #ff4c4c;
+  margin-top: 15px;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .input-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  input, button {
+    width: 100%;
+  }
+}
